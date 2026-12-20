@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">Avatar cowok 3</title>
+  <rect width="256" height="256" fill="#ffe7d6"/>
+  <circle cx="128" cy="118" r="98" fill="#ffffff" opacity="0.3"/>
+
+  <!-- Leher -->
+  <rect x="113" y="142" width="30" height="54" rx="12" fill="#a3663f"/>
+
+  <!-- Bahu & kaos -->
+  <path d="M28 256 C32 212 76 192 128 192 C180 192 224 212 228 256 Z" fill="#6b7f95"/>
+  <path d="M104 194 Q128 214 152 194" fill="none" stroke="#586b80" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Rambut keriting belakang -->
+  <g fill="#241f1d">
+    <circle cx="128" cy="78" r="52"/>
+    <circle cx="86" cy="78" r="22"/>
+    <circle cx="104" cy="52" r="24"/>
+    <circle cx="132" cy="44" r="24"/>
+    <circle cx="160" cy="52" r="23"/>
+    <circle cx="176" cy="76" r="21"/>
+    <circle cx="72" cy="100" r="16"/>
+    <circle cx="184" cy="100" r="16"/>
+  </g>
+
+  <!-- Telinga -->
+  <circle cx="80" cy="114" r="10" fill="#b97a52"/>
+  <circle cx="176" cy="114" r="10" fill="#b97a52"/>
+
+  <!-- Kepala -->
+  <ellipse cx="128" cy="108" rx="48" ry="56" fill="#b97a52"/>
+
+  <!-- Poni keriting -->
+  <g fill="#241f1d">
+    <circle cx="96" cy="72" r="13"/>
+    <circle cx="116" cy="62" r="14"/>
+    <circle cx="140" cy="62" r="14"/>
+    <circle cx="160" cy="74" r="13"/>
+    <circle cx="172" cy="92" r="10"/>
+    <circle cx="84" cy="90" r="10"/>
+  </g>
+
+  <!-- Alis -->
+  <path d="M100 99 Q108 95 116 98" fill="none" stroke="#241f1d" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M156 99 Q148 95 140 98" fill="none" stroke="#241f1d" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- Mata -->
+  <circle cx="109" cy="112" r="4.5" fill="#241f1d"/>
+  <circle cx="147" cy="112" r="4.5" fill="#241f1d"/>
+
+  <!-- Pipi & senyum -->
+  <circle cx="95" cy="128" r="7.5" fill="#f29b8f" opacity="0.26"/>
+  <circle cx="161" cy="128" r="7.5" fill="#f29b8f" opacity="0.26"/>
+  <path d="M115 135 Q128 146 141 135" fill="none" stroke="#5e3323" stroke-width="4" stroke-linecap="round"/>
+</svg>

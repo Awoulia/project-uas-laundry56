@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">Avatar cowok 2</title>
+  <rect width="256" height="256" fill="#d9efe4"/>
+  <circle cx="128" cy="118" r="98" fill="#ffffff" opacity="0.32"/>
+
+  <!-- Leher -->
+  <rect x="113" y="142" width="30" height="54" rx="12" fill="#c48a61"/>
+
+  <!-- Bahu & kaos -->
+  <path d="M28 256 C32 212 76 192 128 192 C180 192 224 212 228 256 Z" fill="#de8d6f"/>
+  <path d="M104 194 Q128 214 152 194" fill="none" stroke="#c67759" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Telinga -->
+  <circle cx="80" cy="114" r="10" fill="#d9a077"/>
+  <circle cx="176" cy="114" r="10" fill="#d9a077"/>
+
+  <!-- Kepala -->
+  <ellipse cx="128" cy="108" rx="48" ry="56" fill="#d9a077"/>
+
+  <!-- Rambut belah samping -->
+  <path d="M104 54 C114 38 142 34 158 50 C144 44 128 48 116 60 Z" fill="#4a3426"/>
+  <path d="M77 112 C72 66 98 42 132 42 C162 42 185 68 179 114 C173 96 160 86 146 88 C132 90 122 78 106 86 C94 92 86 104 77 112 Z" fill="#4a3426"/>
+
+  <!-- Alis -->
+  <path d="M99 97 Q107 93 116 96" fill="none" stroke="#3a2a20" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M157 97 Q149 93 140 96" fill="none" stroke="#3a2a20" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- Mata -->
+  <circle cx="109" cy="112" r="4.2" fill="#2e3440"/>
+  <circle cx="147" cy="112" r="4.2" fill="#2e3440"/>
+
+  <!-- Pipi & senyum -->
+  <circle cx="95" cy="128" r="7.5" fill="#ef8a8a" opacity="0.25"/>
+  <circle cx="161" cy="128" r="7.5" fill="#ef8a8a" opacity="0.25"/>
+  <path d="M116 136 Q128 146 140 136" fill="none" stroke="#7a4438" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Kacamata bulat -->
+  <g fill="#ffffff" fill-opacity="0.22" stroke="#3b4a5a" stroke-width="3" stroke-linecap="round">
+    <circle cx="109" cy="112" r="15"/>
+    <circle cx="147" cy="112" r="15"/>
+    <path d="M124 112 L132 112" fill="none"/>
+    <path d="M94 110 L81 105" fill="none"/>
+    <path d="M162 110 L175 105" fill="none"/>
+  </g>
+</svg>

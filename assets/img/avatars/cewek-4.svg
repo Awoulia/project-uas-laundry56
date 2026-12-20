@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">Avatar cewek 4</title>
+  <rect width="256" height="256" fill="#ffe7d6"/>
+  <circle cx="128" cy="118" r="98" fill="#ffffff" opacity="0.3"/>
+
+  <!-- Leher -->
+  <rect x="113" y="142" width="30" height="54" rx="12" fill="#b37850"/>
+
+  <!-- Bahu & kaos -->
+  <path d="M28 256 C32 212 76 192 128 192 C180 192 224 212 228 256 Z" fill="#d98a96"/>
+  <path d="M104 194 Q128 214 152 194" fill="none" stroke="#c07783" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Rambut bob bergelombang -->
+  <path d="M70 112 C66 58 94 34 128 34 C162 34 190 58 186 112 C192 138 186 170 168 184 C156 174 152 156 150 138 L106 138 C104 156 100 174 88 184 C70 170 64 138 70 112 Z" fill="#2f2a28"/>
+
+  <!-- Kepala -->
+  <ellipse cx="128" cy="108" rx="48" ry="56" fill="#c98d62"/>
+
+  <!-- Poni -->
+  <path d="M80 108 C77 62 102 40 134 40 C162 40 181 62 177 108 C172 86 160 70 142 66 C120 62 98 82 80 108 Z" fill="#2f2a28"/>
+
+  <!-- Anting -->
+  <circle cx="83" cy="131" r="4.5" fill="#f0be5c"/>
+  <circle cx="173" cy="131" r="4.5" fill="#f0be5c"/>
+
+  <!-- Alis -->
+  <path d="M100 98 Q108 94 116 97" fill="none" stroke="#2f2a28" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M156 98 Q148 94 140 97" fill="none" stroke="#2f2a28" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- Mata -->
+  <circle cx="109" cy="112" r="4.4" fill="#241f1d"/>
+  <circle cx="147" cy="112" r="4.4" fill="#241f1d"/>
+
+  <!-- Pipi & senyum -->
+  <circle cx="95" cy="128" r="7.5" fill="#f29b8f" opacity="0.3"/>
+  <circle cx="161" cy="128" r="7.5" fill="#f29b8f" opacity="0.3"/>
+  <path d="M115 136 Q128 147 141 136" fill="none" stroke="#7a3c30" stroke-width="4" stroke-linecap="round"/>
+</svg>

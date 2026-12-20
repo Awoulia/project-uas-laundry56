@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">Avatar cewek 2</title>
+  <rect width="256" height="256" fill="#dcebf7"/>
+  <circle cx="128" cy="118" r="98" fill="#ffffff" opacity="0.3"/>
+
+  <!-- Bahu & atasan -->
+  <path d="M28 256 C32 212 76 192 128 192 C180 192 224 212 228 256 Z" fill="#7c8fb0"/>
+
+  <!-- Hijab -->
+  <path d="M128 30 C86 30 58 62 58 108 C58 140 50 172 36 208 C56 226 90 232 128 232 C166 232 200 226 220 208 C206 172 198 140 198 108 C198 62 170 30 128 30 Z" fill="#e8949f"/>
+
+  <!-- Lipatan hijab -->
+  <path d="M64 142 C62 174 55 196 46 212" fill="none" stroke="#d97f8d" stroke-width="4" stroke-linecap="round"/>
+  <path d="M192 142 C194 174 201 196 210 212" fill="none" stroke="#d97f8d" stroke-width="4" stroke-linecap="round"/>
+  <path d="M128 30 L128 50" fill="none" stroke="#d97f8d" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Bingkai dalam hijab -->
+  <ellipse cx="128" cy="108" rx="46" ry="56" fill="#d97f8d"/>
+
+  <!-- Wajah -->
+  <ellipse cx="128" cy="109" rx="38" ry="50" fill="#e8b48c"/>
+
+  <!-- Alis -->
+  <path d="M101 98 Q109 94 117 97" fill="none" stroke="#4a3426" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M155 98 Q147 94 139 97" fill="none" stroke="#4a3426" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- Mata -->
+  <circle cx="111" cy="112" r="4.2" fill="#2e3440"/>
+  <circle cx="145" cy="112" r="4.2" fill="#2e3440"/>
+
+  <!-- Pipi & senyum -->
+  <circle cx="101" cy="127" r="6.5" fill="#ef8a8a" opacity="0.3"/>
+  <circle cx="155" cy="127" r="6.5" fill="#ef8a8a" opacity="0.3"/>
+  <path d="M117 135 Q128 145 139 135" fill="none" stroke="#8a4b3c" stroke-width="4" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">Avatar cewek 3</title>
+  <rect width="256" height="256" fill="#d9efe4"/>
+  <circle cx="128" cy="118" r="98" fill="#ffffff" opacity="0.32"/>
+
+  <!-- Leher -->
+  <rect x="113" y="142" width="30" height="54" rx="12" fill="#e3b594"/>
+
+  <!-- Bahu & kaos -->
+  <path d="M28 256 C32 212 76 192 128 192 C180 192 224 212 228 256 Z" fill="#8a7bb8"/>
+  <path d="M104 194 Q128 214 152 194" fill="none" stroke="#77689f" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Sanggul & rambut belakang -->
+  <circle cx="128" cy="36" r="21" fill="#4a3426"/>
+  <ellipse cx="128" cy="98" rx="53" ry="58" fill="#4a3426"/>
+
+  <!-- Kepala -->
+  <ellipse cx="128" cy="108" rx="48" ry="56" fill="#f4cdb0"/>
+
+  <!-- Rambut ditarik ke belakang -->
+  <path d="M80 106 C78 62 100 42 128 42 C156 42 179 62 176 106 C166 82 148 68 128 68 C108 68 90 82 80 106 Z" fill="#4a3426"/>
+  <path d="M79 106 Q77 124 86 136 Q86 120 86 104 Z" fill="#4a3426"/>
+  <path d="M177 106 Q179 124 170 136 Q170 120 170 104 Z" fill="#4a3426"/>
+
+  <!-- Anting -->
+  <circle cx="80" cy="130" r="4.5" fill="#f0be5c"/>
+  <circle cx="176" cy="130" r="4.5" fill="#f0be5c"/>
+
+  <!-- Alis -->
+  <path d="M99 97 Q107 93 116 96" fill="none" stroke="#3a2a20" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M157 97 Q149 93 140 96" fill="none" stroke="#3a2a20" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- Mata -->
+  <circle cx="109" cy="112" r="4" fill="#2e3440"/>
+  <circle cx="147" cy="112" r="4" fill="#2e3440"/>
+
+  <!-- Pipi & senyum -->
+  <circle cx="95" cy="128" r="7.5" fill="#ef8a8a" opacity="0.3"/>
+  <circle cx="161" cy="128" r="7.5" fill="#ef8a8a" opacity="0.3"/>
+  <path d="M116 136 Q128 146 140 136" fill="none" stroke="#9a4a48" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Kacamata bulat -->
+  <g fill="#ffffff" fill-opacity="0.22" stroke="#3b4a5a" stroke-width="3" stroke-linecap="round">
+    <circle cx="109" cy="112" r="15"/>
+    <circle cx="147" cy="112" r="15"/>
+    <path d="M124 112 L132 112" fill="none"/>
+    <path d="M94 110 L81 105" fill="none"/>
+    <path d="M162 110 L175 105" fill="none"/>
+  </g>
+</svg>

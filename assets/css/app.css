@@ -1,0 +1,1565 @@
+/* ============================================================
+   Tema Halaman Setelah Login — Laundry 56
+   Mengikuti gaya pastel semi-clean halaman login.
+   Di-scope ke body.app-page agar tidak mengganggu halaman auth.
+   ============================================================ */
+
+/* Plus Jakarta Sans (self-hosted, variable weight 400-800) */
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("../fonts/plus-jakarta-sans-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("../fonts/plus-jakarta-sans-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+body.app-page {
+  --app-primary: #4f78a3;
+  --app-primary-hover: #436a93;
+  --app-primary-active: #3b5d82;
+  --app-bg: #eef3f8;
+  --app-surface: #fffefc;
+  --app-surface-2: #f7fafc;
+  --app-text: #33404d;
+  --app-muted: #6a7683;
+  --app-border: #e2e8e4;
+  --app-border-soft: #eef2f4;
+  --app-ring: rgba(79, 120, 163, 0.16);
+  --app-pastel-sky: #dcebf7;
+  --app-pastel-mint: #d9efe4;
+  --app-pastel-peach: #ffe7d6;
+  --app-pastel-rose: #f3dfe3;
+  --app-pastel-lavender: #ece6f7;
+  --app-shadow: 0 16px 38px -28px rgba(56, 78, 100, 0.42);
+
+  /* Variabel Bootstrap agar komponen ikut palet dusty blue */
+  --bs-primary: #4f78a3;
+  --bs-primary-rgb: 79, 120, 163;
+  --bs-link-color: #4f78a3;
+  --bs-link-color-rgb: 79, 120, 163;
+  --bs-link-hover-color: #436a93;
+  --bs-link-hover-color-rgb: 67, 106, 147;
+  --bs-body-bg: #fffefc;
+  --bs-body-bg-rgb: 255, 254, 252;
+  --bs-body-color: #33404d;
+  --bs-body-color-rgb: 51, 64, 77;
+  --bs-secondary-color: rgba(51, 64, 77, 0.68);
+  --bs-emphasis-color: #2b3642;
+  --bs-emphasis-color-rgb: 43, 54, 66;
+  --bs-tertiary-bg: #eef3f8;
+  --bs-tertiary-bg-rgb: 238, 243, 248;
+  --bs-border-color: #e2e8e4;
+  --bs-border-color-translucent: rgba(51, 64, 77, 0.08);
+
+  color-scheme: light;
+  font-family: "Plus Jakarta Sans", "Source Sans 3", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--app-text);
+  background-color: var(--app-bg);
+  background-image:
+    radial-gradient(760px 440px at 100% 0%, rgba(220, 235, 247, 0.6), transparent 65%),
+    radial-gradient(680px 440px at 0% 100%, rgba(217, 239, 228, 0.55), transparent 65%);
+  background-attachment: fixed;
+  -webkit-font-smoothing: antialiased;
+}
+
+body.app-page h1,
+body.app-page h2,
+body.app-page h3,
+body.app-page h4,
+body.app-page h5,
+body.app-page h6 {
+  color: var(--app-text);
+}
+
+/* ---------- Logo mesin cuci di brand sidebar ---------- */
+.app-brand-mark {
+  flex: none;
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  color: var(--app-primary);
+  background: #dcebf7;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+.app-brand-mark svg {
+  width: 23px;
+  height: 23px;
+  display: block;
+}
+
+.app-brand-mark .app-drum {
+  transform-origin: 16px 19px;
+  animation: app-drum-spin 5s linear infinite;
+}
+
+@keyframes app-drum-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ---------- Sidebar biru dusty ---------- */
+body.app-page .app-sidebar {
+  --lte-sidebar-hover-bg: rgba(255, 255, 255, 0.12);
+  --lte-sidebar-color: rgba(255, 255, 255, 0.84);
+  --lte-sidebar-hover-color: #fff;
+  --lte-sidebar-active-color: #fff;
+  --lte-sidebar-menu-active-bg: rgba(255, 255, 255, 0.18);
+  --lte-sidebar-menu-active-color: #fff;
+  --lte-sidebar-submenu-bg: transparent;
+  --lte-sidebar-submenu-color: rgba(255, 255, 255, 0.82);
+  --lte-sidebar-submenu-hover-color: #fff;
+  --lte-sidebar-submenu-hover-bg: rgba(255, 255, 255, 0.1);
+  --lte-sidebar-submenu-active-color: #fff;
+  --lte-sidebar-submenu-active-bg: rgba(255, 255, 255, 0.18);
+  --lte-sidebar-header-color: rgba(255, 255, 255, 0.65);
+  background-color: var(--app-primary) !important;
+  box-shadow: none !important;
+}
+
+body.app-page .app-sidebar .sidebar-brand {
+  border-bottom-color: rgba(255, 255, 255, 0.16);
+}
+
+body.app-page .app-sidebar .sidebar-brand .brand-link {
+  gap: 9px;
+  align-items: center;
+}
+
+body.app-page .app-sidebar .sidebar-brand .brand-text {
+  margin-left: 0;
+  color: #fff;
+  font-size: 1.06rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+body.app-page .app-sidebar .sidebar-brand .brand-text:hover {
+  color: #fff;
+}
+
+/* Panel & isi sidebar tampil statis; efek menonjol hanya saat hover/fokus */
+body.app-page .app-sidebar,
+body.app-page .app-sidebar .sidebar-brand,
+body.app-page .app-sidebar .sidebar-search,
+body.app-page .app-sidebar .sidebar-wrapper,
+body.app-page .app-sidebar .sidebar-wrapper .sidebar-menu > .nav-item,
+body.app-page .app-sidebar .sidebar-wrapper .sidebar-menu .nav-link,
+body.app-page .app-sidebar .sidebar-wrapper .sidebar-menu .nav-link .nav-icon,
+body.app-page .app-sidebar .sidebar-wrapper .sidebar-menu .nav-link .sidebar-order-badge {
+  animation: none;
+}
+
+body.app-page .app-sidebar .sidebar-wrapper .sidebar-menu .nav-link {
+  position: relative;
+  border-radius: 10px;
+  font-size: 0.88rem;
+  font-weight: 500;
+  padding: 0.55rem 0.7rem;
+  margin-bottom: 2px;
+  transform-origin: left center;
+  transition: background-color 0.18s ease, color 0.18s ease,
+    box-shadow 0.18s ease, transform 0.18s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+body.app-page .app-sidebar .sidebar-wrapper .sidebar-menu .nav-link p {
+  padding-left: 0.55rem;
+}
+
+body.app-page .app-sidebar .sidebar-wrapper .sidebar-menu .nav-link .nav-icon {
+  font-size: 0.92rem;
+  opacity: 0.92;
+  transform-origin: center;
+  transition: transform 0.18s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.18s ease;
+}
+
+body.app-page .app-sidebar .sidebar-wrapper .sidebar-menu .nav-link.active,
+body.app-page .app-sidebar .sidebar-wrapper .sidebar-menu .nav-link:hover,
+body.app-page .app-sidebar .sidebar-wrapper .sidebar-menu .nav-link:focus-visible {
+  color: #fff;
+}
+
+body.app-page .app-sidebar .sidebar-wrapper .sidebar-menu .nav-link.active .nav-icon {
+  opacity: 1;
+}
+
+body.app-page .app-sidebar .sidebar-wrapper .sidebar-menu .nav-link:hover,
+body.app-page .app-sidebar .sidebar-wrapper .sidebar-menu .nav-link:focus-visible {
+  background-color: rgba(255, 255, 255, 0.16);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.14),
+    0 9px 18px -12px rgba(8, 22, 38, 0.7);
+  transform: scale(1.02);
+}
+
+body.app-page .app-sidebar .sidebar-wrapper .sidebar-menu .nav-link:hover .nav-icon,
+body.app-page .app-sidebar .sidebar-wrapper .sidebar-menu .nav-link:focus-visible .nav-icon {
+  opacity: 1;
+  transform: scale(1.14);
+}
+
+body.app-page .app-sidebar .sidebar-wrapper .sidebar-menu .nav-link:focus-visible {
+  outline: 2px solid rgba(255, 255, 255, 0.85);
+  outline-offset: 2px;
+}
+
+body.app-page .app-sidebar .sidebar-wrapper .sidebar-menu .nav-link:active {
+  transform: scale(0.99);
+  transition-duration: 70ms;
+}
+
+body.app-page
+  .app-sidebar
+  .sidebar-wrapper
+  .sidebar-menu
+  > .nav-item
+  > .nav-link.active {
+  box-shadow: inset 3px 0 0 rgba(255, 255, 255, 0.92);
+}
+
+body.app-page
+  .app-sidebar
+  .sidebar-wrapper
+  .sidebar-menu
+  > .nav-item
+  > .nav-link.active:hover,
+body.app-page
+  .app-sidebar
+  .sidebar-wrapper
+  .sidebar-menu
+  > .nav-item
+  > .nav-link.active:focus-visible {
+  background-color: rgba(255, 255, 255, 0.2);
+  box-shadow: inset 3px 0 0 rgba(255, 255, 255, 0.95),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.14),
+    0 9px 18px -12px rgba(8, 22, 38, 0.7);
+  transform: scale(1.02);
+}
+
+/* Penanda jumlah pesanan baru di menu sidebar (statis) */
+body.app-page .app-sidebar .sidebar-wrapper .sidebar-menu .nav-link .sidebar-order-badge {
+  background-color: #e05252 !important;
+  color: #fff !important;
+  font-size: 0.68rem;
+  font-weight: 700;
+  line-height: 1;
+  min-width: 1.25rem;
+  padding: 0.28rem 0.42rem;
+  text-align: center;
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.16);
+}
+
+body.app-page .app-sidebar .sidebar-wrapper .sidebar-menu .nav-treeview {
+  padding-left: 0.15rem;
+}
+
+/* Scrollbar native sidebar (pengganti OverlayScrollbars) */
+body.app-page .app-sidebar .sidebar-wrapper {
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.4) transparent;
+}
+
+body.app-page .app-sidebar .sidebar-wrapper::-webkit-scrollbar {
+  width: 6px;
+}
+
+body.app-page .app-sidebar .sidebar-wrapper::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+body.app-page .app-sidebar .sidebar-wrapper::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.35);
+  border-radius: 999px;
+}
+
+/* Search box di sidebar */
+body.app-page .app-sidebar .sidebar-search .form-control {
+  background-color: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 10px;
+  color: #fff;
+  font-size: 0.82rem;
+  box-shadow: none;
+}
+
+body.app-page .app-sidebar .sidebar-search .form-control::placeholder {
+  color: rgba(255, 255, 255, 0.68);
+}
+
+body.app-page .app-sidebar .sidebar-search .form-control:focus {
+  background-color: rgba(255, 255, 255, 0.2);
+  border-color: rgba(255, 255, 255, 0.45);
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.12);
+}
+
+body.app-page .app-sidebar .sidebar-search [data-lte-search-empty] {
+  color: rgba(255, 255, 255, 0.78) !important;
+}
+
+/* ---------- Header / navbar atas ---------- */
+body.app-page .app-header {
+  background-color: var(--app-surface) !important;
+  border-bottom: 1px solid var(--app-border);
+  box-shadow: 0 8px 22px -20px rgba(56, 78, 100, 0.45);
+}
+
+body.app-page .app-header .nav-link {
+  color: var(--app-text);
+  font-size: 0.86rem;
+  font-weight: 600;
+}
+
+body.app-page .app-header .user-image {
+  width: 2rem;
+  height: 2rem;
+  object-fit: cover;
+  border: 2px solid #e3edf6;
+}
+
+/* Navigasi mobile: tombol menu + brand di header */
+body.app-page .app-header .app-header-mobile {
+  flex: 1 1 auto;
+  min-width: 0;
+  gap: 0.5rem;
+}
+
+body.app-page .app-header .app-sidebar-toggle {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0;
+  border: 1px solid #d5e2ee;
+  border-radius: 11px;
+  background-color: #f2f7fb;
+  color: var(--app-primary);
+  font-size: 1.35rem;
+  line-height: 1;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+body.app-page .app-header .app-sidebar-toggle:hover {
+  background-color: #e4eef7;
+  border-color: #c2d4e5;
+  color: var(--app-primary-hover);
+}
+
+body.app-page .app-header .app-sidebar-toggle:active {
+  background-color: #d9e7f3;
+}
+
+body.app-page .app-header .app-sidebar-toggle:focus-visible {
+  outline: 0;
+  border-color: #8fb0cf;
+  box-shadow: 0 0 0 3px var(--app-ring);
+}
+
+body.app-page .app-header .app-header-brand {
+  min-width: 0;
+  overflow: hidden;
+  color: var(--app-text);
+  font-size: 1.02rem;
+  font-weight: 800;
+  letter-spacing: -0.015em;
+  text-decoration: none;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+body.app-page .app-header .app-header-brand:hover,
+body.app-page .app-header .app-header-brand:focus-visible {
+  color: var(--app-primary-hover);
+}
+
+body.app-page.sidebar-open .sidebar-overlay {
+  background-color: rgba(31, 48, 66, 0.42);
+}
+
+body.app-page .dropdown-menu {
+  padding: 0.4rem;
+  border: 1px solid var(--app-border);
+  border-radius: 14px;
+  box-shadow: 0 20px 40px -24px rgba(56, 78, 100, 0.45);
+}
+
+body.app-page .dropdown-menu .user-header.text-bg-primary {
+  border-radius: 10px 10px 0 0;
+}
+
+body.app-page .dropdown-menu .user-header img {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+}
+
+body.app-page .dropdown-menu .user-footer {
+  margin-top: 0.4rem;
+  padding: 0.6rem 0.5rem 0.2rem;
+  background-color: transparent;
+  border-top: 1px solid var(--app-border);
+}
+
+body.app-page .dropdown-menu .user-footer .btn {
+  font-size: 0.82rem;
+}
+
+/* ---------- Area konten ---------- */
+body.app-page .app-content-header {
+  padding: 1.1rem 0.75rem 0.4rem;
+}
+
+body.app-page .app-content-header h1 {
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+body.app-page .app-content {
+  padding: 0 0.75rem 1rem;
+}
+
+/* Animasi masuk halaman: konten utama muncul halus (pop-up) */
+@keyframes app-page-enter {
+  0% {
+    opacity: 0;
+    transform: translateY(14px) scale(0.985);
+  }
+  100% {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+body.app-page .app-main {
+  transform-origin: 50% 0;
+  animation: app-page-enter 0.42s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+}
+
+body.app-page .app-main .app-content-header .breadcrumb {
+  font-size: 0.82rem;
+}
+
+body.app-page .app-main .app-content-header .breadcrumb a {
+  color: var(--app-primary);
+  font-weight: 600;
+}
+
+body.app-page .app-main .app-content-header .breadcrumb a:hover {
+  color: var(--app-primary-hover);
+}
+
+body.app-page .breadcrumb-item.active {
+  color: var(--app-muted);
+}
+
+/* ---------- Card ---------- */
+body.app-page .card {
+  --bs-card-bg: var(--app-surface);
+  --bs-card-border-color: var(--app-border);
+  --bs-card-border-radius: 16px;
+  --bs-card-inner-border-radius: 16px;
+  --bs-card-cap-bg: transparent;
+  --bs-card-cap-padding-y: 0.9rem;
+  --bs-card-cap-padding-x: 1.15rem;
+  --bs-card-spacer-y: 1.1rem;
+  --bs-card-spacer-x: 1.15rem;
+  border-radius: 16px;
+  box-shadow: var(--app-shadow);
+}
+
+body.app-page .card.card-outline {
+  border-top-width: 3px;
+  border-top-color: var(--app-primary);
+}
+
+body.app-page .card-header {
+  border-bottom-color: var(--app-border);
+}
+
+body.app-page .card-footer {
+  background-color: #fafcfb;
+  border-top-color: var(--app-border);
+}
+
+body.app-page .card-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--app-text);
+}
+
+/* ---------- Tombol ---------- */
+body.app-page .btn {
+  border-radius: 10px;
+  font-size: 0.86rem;
+  font-weight: 600;
+  box-shadow: none;
+}
+
+body.app-page .btn-primary {
+  --bs-btn-bg: var(--app-primary);
+  --bs-btn-border-color: var(--app-primary);
+  --bs-btn-hover-bg: var(--app-primary-hover);
+  --bs-btn-hover-border-color: var(--app-primary-hover);
+  --bs-btn-active-bg: var(--app-primary-active);
+  --bs-btn-active-border-color: var(--app-primary-active);
+  --bs-btn-disabled-bg: var(--app-primary);
+  --bs-btn-disabled-border-color: var(--app-primary);
+  --bs-btn-focus-shadow-rgb: 79, 120, 163;
+}
+
+body.app-page .btn-outline-secondary {
+  --bs-btn-color: var(--app-primary);
+  --bs-btn-border-color: #cfdae4;
+  --bs-btn-hover-bg: #eaf1f7;
+  --bs-btn-hover-border-color: #b9cbdb;
+  --bs-btn-hover-color: var(--app-primary-hover);
+  --bs-btn-active-bg: #dfe9f2;
+  --bs-btn-active-border-color: #adc2d5;
+  --bs-btn-active-color: var(--app-primary-active);
+  --bs-btn-focus-shadow-rgb: 79, 120, 163;
+}
+
+body.app-page .btn-warning {
+  --bs-btn-color: #4a3a1f;
+  --bs-btn-bg: #e8c690;
+  --bs-btn-border-color: #e8c690;
+  --bs-btn-hover-color: #3f3119;
+  --bs-btn-hover-bg: #dfba7e;
+  --bs-btn-hover-border-color: #dfba7e;
+  --bs-btn-active-color: #3f3119;
+  --bs-btn-active-bg: #d5ae70;
+  --bs-btn-active-border-color: #d5ae70;
+  --bs-btn-focus-shadow-rgb: 213, 174, 112;
+}
+
+body.app-page .btn-outline-danger {
+  --bs-btn-color: #a25964;
+  --bs-btn-border-color: #e3c4c8;
+  --bs-btn-hover-bg: #f7e9ea;
+  --bs-btn-hover-border-color: #d9aeb4;
+  --bs-btn-hover-color: #8a4450;
+  --bs-btn-active-bg: #f1dcde;
+  --bs-btn-active-border-color: #d3a2a9;
+  --bs-btn-active-color: #7c3b46;
+  --bs-btn-focus-shadow-rgb: 201, 139, 139;
+}
+
+/* ---------- Form ---------- */
+body.app-page .form-label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--app-text);
+  margin-bottom: 0.35rem;
+}
+
+body.app-page .form-control,
+body.app-page .form-select {
+  background-color: #f8faf9;
+  border: 1px solid var(--app-border);
+  border-radius: 11px;
+  color: var(--app-text);
+  font-size: 0.88rem;
+  box-shadow: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+body.app-page .form-control::placeholder {
+  color: var(--app-muted);
+  opacity: 0.8;
+}
+
+body.app-page .form-control:hover,
+body.app-page .form-select:hover {
+  border-color: #c5d3df;
+}
+
+body.app-page .form-control:focus,
+body.app-page .form-select:focus {
+  background-color: var(--app-surface);
+  border-color: #8fb0cf;
+  box-shadow: 0 0 0 3px var(--app-ring);
+}
+
+body.app-page .form-control:-webkit-autofill,
+body.app-page .form-control:-webkit-autofill:hover,
+body.app-page .form-control:-webkit-autofill:focus {
+  -webkit-text-fill-color: var(--app-text);
+  transition: background-color 9999s ease-in-out 0s;
+}
+
+body.app-page .form-text {
+  color: var(--app-muted);
+  font-size: 0.78rem;
+}
+
+body.app-page .form-select {
+  padding-right: 2.2rem;
+}
+
+body.app-page .input-group-text {
+  background-color: #f1f5f8;
+  border-color: var(--app-border);
+  color: var(--app-muted);
+  font-size: 0.82rem;
+}
+
+body.app-page .input-group > :not(:first-child) {
+  border-top-left-radius: 0 !important;
+  border-bottom-left-radius: 0 !important;
+}
+
+body.app-page .input-group > :not(:last-child) {
+  border-top-right-radius: 0 !important;
+  border-bottom-right-radius: 0 !important;
+}
+
+body.app-page .form-check-input {
+  border-color: #cbd6df;
+  background-color: #f8faf9;
+}
+
+body.app-page .form-check-input:checked {
+  background-color: var(--app-primary);
+  border-color: var(--app-primary);
+}
+
+body.app-page .form-check-input:focus {
+  border-color: #8fb0cf;
+  box-shadow: 0 0 0 0.2rem var(--app-ring);
+}
+
+/* ---------- Nav pills (pilih kota di Cek Harga) ---------- */
+body.app-page .nav-pills {
+  --bs-nav-pills-link-active-bg: var(--app-primary);
+  --bs-nav-pills-link-active-color: #fff;
+}
+
+body.app-page .nav-pills .nav-link {
+  padding: 0.38rem 0.9rem;
+  background-color: var(--app-surface);
+  border: 1px solid var(--app-border);
+  border-radius: 999px;
+  color: var(--app-primary);
+  font-size: 0.83rem;
+  font-weight: 600;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+body.app-page .nav-pills .nav-link:hover {
+  background-color: #eaf1f7;
+  border-color: #cfdae4;
+  color: var(--app-primary-hover);
+}
+
+body.app-page .nav-pills .nav-link.active {
+  background-color: var(--app-primary);
+  border-color: var(--app-primary);
+  color: #fff;
+}
+
+/* ---------- Tabel ---------- */
+body.app-page .table {
+  --bs-table-bg: transparent;
+  --bs-table-color: var(--app-text);
+  --bs-table-border-color: var(--app-border-soft);
+  --bs-table-striped-bg: #f7fafb;
+  --bs-table-striped-color: var(--app-text);
+  --bs-table-hover-bg: #f1f6fa;
+  --bs-table-hover-color: var(--app-text);
+  font-size: 0.88rem;
+  margin-bottom: 0;
+}
+
+body.app-page .table > thead > tr > th {
+  padding: 0.8rem 0.75rem;
+  background-color: #f4f8fb;
+  color: #5b6b79;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  border-bottom: 1px solid var(--app-border);
+}
+
+body.app-page .table > tbody > tr > td {
+  padding: 0.8rem 0.75rem;
+  vertical-align: middle;
+}
+
+/* ---------- Small box, badge, progress (versi pastel) ---------- */
+body.app-page .small-box {
+  overflow: hidden;
+  border-radius: 18px;
+  color: var(--app-text) !important;
+  box-shadow: var(--app-shadow);
+}
+
+body.app-page .small-box.text-bg-primary {
+  background-color: var(--app-pastel-sky) !important;
+  color: var(--app-text) !important;
+}
+
+body.app-page .small-box.text-bg-success {
+  background-color: var(--app-pastel-mint) !important;
+  color: var(--app-text) !important;
+}
+
+body.app-page .small-box.text-bg-warning {
+  background-color: var(--app-pastel-peach) !important;
+  color: var(--app-text) !important;
+}
+
+body.app-page .small-box.text-bg-danger {
+  background-color: var(--app-pastel-rose) !important;
+  color: var(--app-text) !important;
+}
+
+body.app-page .small-box > .inner {
+  padding: 1.05rem 1.15rem;
+}
+
+body.app-page .small-box h3 {
+  color: var(--app-text);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+body.app-page .small-box p {
+  color: rgba(51, 64, 77, 0.75);
+  font-weight: 500;
+}
+
+body.app-page .small-box .small-box-icon {
+  color: rgba(51, 64, 77, 0.16);
+}
+
+body.app-page .small-box > .small-box-footer {
+  padding: 0.45rem 1.15rem;
+  background-color: rgba(255, 255, 255, 0.45);
+  color: var(--app-text) !important;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+body.app-page .small-box > .small-box-footer.link-light,
+body.app-page .small-box > .small-box-footer.link-dark {
+  color: var(--app-text) !important;
+}
+
+body.app-page .small-box > .small-box-footer:hover {
+  background-color: rgba(255, 255, 255, 0.7);
+  color: var(--app-primary) !important;
+}
+
+body.app-page .badge {
+  border-radius: 999px;
+  font-weight: 600;
+}
+
+body.app-page .badge.text-bg-secondary {
+  background-color: #e7edf1 !important;
+  color: #51606e !important;
+}
+
+body.app-page .badge.text-bg-primary {
+  background-color: var(--app-pastel-sky) !important;
+  color: #33608c !important;
+}
+
+body.app-page .badge.text-bg-success {
+  background-color: var(--app-pastel-mint) !important;
+  color: #2f6b52 !important;
+}
+
+body.app-page .badge.text-bg-warning {
+  background-color: var(--app-pastel-peach) !important;
+  color: #7a4a1f !important;
+}
+
+body.app-page .badge.text-bg-danger {
+  background-color: var(--app-pastel-rose) !important;
+  color: #7c3b46 !important;
+}
+
+body.app-page .progress {
+  background-color: #e7eef4;
+  border-radius: 999px;
+}
+
+body.app-page .progress-bar {
+  background-color: var(--app-primary);
+  border-radius: 999px;
+}
+
+body.app-page .progress-bar.progress-bar-danger {
+  background-color: #d99aa3;
+}
+
+body.app-page .progress-bar.text-bg-warning {
+  background-color: #e8c690 !important;
+  color: transparent !important;
+}
+
+body.app-page .progress-bar.text-bg-success {
+  background-color: #9ccdb6 !important;
+  color: transparent !important;
+}
+
+body.app-page .progress-bar.text-bg-primary {
+  background-color: var(--app-primary) !important;
+  color: transparent !important;
+}
+
+/* ---------- Alert & list group ---------- */
+body.app-page .alert {
+  border-width: 1px;
+  border-radius: 12px;
+  font-size: 0.84rem;
+}
+
+body.app-page .alert-primary {
+  --bs-alert-color: #31577f;
+  --bs-alert-bg: #e8f1f9;
+  --bs-alert-border-color: #d2e3f2;
+}
+
+body.app-page .list-group-item {
+  border-color: var(--app-border-soft);
+  color: var(--app-text);
+  background-color: transparent;
+}
+
+/* ---------- Responsif ---------- */
+@media (max-width: 991.98px) {
+  body.app-page .app-sidebar .sidebar-wrapper .sidebar-menu .nav-link {
+    padding-top: 0.7rem;
+    padding-bottom: 0.7rem;
+  }
+
+  body.app-page .app-sidebar .sidebar-search .form-control {
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+  }
+}
+
+@media (max-width: 767.98px) {
+  body.app-page .app-content-header {
+    padding: 0.9rem 0.5rem 0.3rem;
+  }
+
+  body.app-page .app-content {
+    padding: 0 0.5rem 0.9rem;
+  }
+
+  body.app-page .small-box > .inner {
+    padding: 0.9rem 1rem;
+  }
+
+  body.app-page .app-header .container-fluid {
+    padding-left: 0.65rem;
+    padding-right: 0.65rem;
+  }
+}
+
+/* ---------- Halaman Rating ---------- */
+body.app-page .rating-score {
+  font-size: 2.75rem;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--app-primary);
+}
+
+body.app-page .rating-picker {
+  display: inline-flex;
+  flex-direction: row-reverse;
+  gap: 0.35rem;
+}
+
+body.app-page .rating-picker label {
+  font-size: 2.1rem;
+  line-height: 1;
+  color: #c9d3dd;
+  cursor: pointer;
+  transition: color 0.15s ease, transform 0.15s ease;
+}
+
+body.app-page .rating-picker label:hover {
+  transform: translateY(-1px);
+}
+
+body.app-page .rating-picker input:checked ~ label,
+body.app-page .rating-picker label:hover ~ label {
+  color: #f5b942;
+}
+
+body.app-page .rating-picker input:focus-visible + label {
+  outline: 2px solid var(--app-primary);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+body.app-page .rating-entries {
+  display: grid;
+  gap: 1rem;
+}
+
+body.app-page .saran-item {
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--app-border);
+  border-radius: 14px;
+  background: var(--app-surface-2);
+}
+
+body.app-page .saran-avatar {
+  flex: none;
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--app-pastel-sky);
+  color: var(--app-primary);
+}
+
+body.app-page .saran-text {
+  margin-top: 0.8rem;
+  white-space: pre-line;
+  line-height: 1.6;
+}
+
+body.app-page .feedback-box {
+  margin-top: 0.85rem;
+  padding: 0.75rem 0.9rem;
+  border-left: 3px solid var(--app-primary);
+  border-radius: 0 10px 10px 0;
+  background: #fff;
+}
+
+body.app-page .feedback-label {
+  margin-bottom: 0.25rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--app-primary);
+}
+
+body.app-page .feedback-form textarea {
+  resize: vertical;
+}
+
+/* ---------- Halaman Outlet ---------- */
+body.app-page .outlet-card {
+  height: 100%;
+  transition: box-shadow 0.18s ease, transform 0.18s ease;
+}
+
+body.app-page .outlet-card:hover {
+  box-shadow: 0 18px 34px -24px rgba(56, 78, 100, 0.45);
+  transform: translateY(-2px);
+}
+
+body.app-page .outlet-meta {
+  display: grid;
+  gap: 0.45rem;
+  margin: 0.85rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+body.app-page .outlet-meta li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: var(--app-muted);
+}
+
+body.app-page .outlet-meta i {
+  margin-top: 0.15rem;
+  color: var(--app-primary);
+}
+
+body.app-page .outlet-distance {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #2f6f55;
+  background: var(--app-pastel-mint);
+  border: 1px solid #cce6d8;
+  border-radius: 999px;
+  padding: 0.2rem 0.6rem;
+}
+
+body.app-page .outlet-nearest-list {
+  display: grid;
+  gap: 0.85rem;
+}
+
+body.app-page .outlet-nearest-item {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--app-border);
+  border-radius: 14px;
+  background: var(--app-surface-2);
+}
+
+body.app-page .outlet-rank {
+  flex: none;
+  width: 30px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  background: var(--app-pastel-sky);
+  color: var(--app-primary);
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+
+body.app-page .outlet-empty-state {
+  padding: 1.25rem;
+  border: 1px dashed #cfdbe5;
+  border-radius: 14px;
+  background: #fbfcfd;
+  color: var(--app-muted);
+  text-align: center;
+}
+
+/* ---------- Foto profil & pemilih avatar ringkas ---------- */
+body.app-page .profile-avatar-area {
+  margin-bottom: 0.75rem;
+  text-align: center;
+}
+
+body.app-page .avatar-editor {
+  display: block;
+}
+
+body.app-page .profile-avatar-trigger {
+  position: relative;
+  display: inline-flex;
+  width: 104px;
+  height: 104px;
+  margin: 0;
+  border-radius: 50%;
+  list-style: none;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body.app-page .profile-avatar-trigger::-webkit-details-marker {
+  display: none;
+}
+
+body.app-page .profile-avatar-trigger::marker {
+  content: "";
+}
+
+body.app-page .profile-avatar-trigger:focus-visible {
+  outline: 3px solid rgba(79, 120, 163, 0.42);
+  outline-offset: 4px;
+}
+
+body.app-page .profile-avatar-trigger .profile-user-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border: 3px solid #fff;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow:
+    0 0 0 1px var(--app-border),
+    0 14px 24px -18px rgba(56, 78, 100, 0.6);
+  transition: box-shadow 0.18s ease, transform 0.18s ease;
+}
+
+body.app-page .profile-avatar-trigger:hover .profile-user-img {
+  transform: translateY(-1px);
+  box-shadow:
+    0 0 0 1px #b9cbdd,
+    0 16px 24px -18px rgba(56, 78, 100, 0.65);
+}
+
+body.app-page .avatar-editor[open] .profile-avatar-trigger .profile-user-img {
+  box-shadow:
+    0 0 0 2px var(--app-primary),
+    0 0 0 5px var(--app-ring);
+}
+
+body.app-page .profile-avatar-badge {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border: 2px solid var(--app-surface);
+  border-radius: 50%;
+  background: var(--app-primary);
+  color: #fff;
+  font-size: 0.82rem;
+  box-shadow: 0 5px 10px -5px rgba(56, 78, 100, 0.65);
+  transition: background-color 0.18s ease, transform 0.18s ease;
+}
+
+body.app-page .profile-avatar-trigger:hover .profile-avatar-badge {
+  background: var(--app-primary-hover);
+  transform: scale(1.05);
+}
+
+body.app-page .avatar-editor[open] .profile-avatar-badge {
+  background: var(--app-primary-active);
+}
+
+body.app-page .avatar-panel {
+  margin-top: 0.65rem;
+  padding: 0.75rem;
+  border: 1px solid var(--app-border);
+  border-radius: 14px;
+  background: var(--app-surface-2);
+  text-align: left;
+}
+
+body.app-page .avatar-panel-title {
+  margin-bottom: 0.55rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--app-text);
+}
+
+body.app-page .avatar-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.4rem;
+  width: 100%;
+  max-width: 15rem;
+  margin-inline: auto;
+}
+
+body.app-page .avatar-grid + .avatar-grid {
+  margin-top: 0.45rem;
+}
+
+body.app-page .avatar-option {
+  position: relative;
+  display: block;
+  margin: 0;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body.app-page .avatar-option-figure {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  border: 2px solid var(--app-border);
+  border-radius: 50%;
+  background: #fff;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease, transform 0.18s ease;
+}
+
+body.app-page .avatar-option-figure img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+body.app-page .avatar-option:hover .avatar-option-figure {
+  border-color: #b9cbdd;
+  transform: translateY(-1px);
+}
+
+body.app-page .avatar-option-input:focus-visible + .avatar-option-figure {
+  outline: 3px solid var(--app-ring);
+  outline-offset: 2px;
+}
+
+body.app-page .avatar-option.is-selected .avatar-option-figure {
+  border-color: var(--app-primary);
+  box-shadow: 0 0 0 3px var(--app-ring);
+}
+
+body.app-page .avatar-option-check {
+  position: absolute;
+  right: -3px;
+  bottom: -3px;
+  display: grid;
+  place-items: center;
+  width: 18px;
+  height: 18px;
+  border: 2px solid var(--app-surface-2);
+  border-radius: 50%;
+  background: var(--app-primary);
+  color: #fff;
+  font-size: 0.58rem;
+  opacity: 0;
+  transform: scale(0.6);
+  transition: opacity 0.18s ease, transform 0.18s ease;
+}
+
+body.app-page .avatar-option.is-selected .avatar-option-check {
+  opacity: 1;
+  transform: scale(1);
+}
+
+body.app-page .avatar-panel-footer {
+  margin-top: 0.65rem;
+  padding-top: 0.65rem;
+  border-top: 1px solid var(--app-border);
+}
+
+body.app-page .avatar-panel-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+body.app-page .avatar-panel-actions .btn {
+  padding: 0.32rem 0.75rem;
+  border-radius: 9px;
+  font-size: 0.78rem;
+  line-height: 1.3;
+}
+
+body.app-page .avatar-status {
+  margin: 0.45rem 0 0;
+  font-size: 0.74rem;
+  line-height: 1.4;
+  color: var(--app-muted);
+  transition: color 0.18s ease;
+}
+
+body.app-page .avatar-status.is-dirty {
+  color: #94651a;
+  font-weight: 600;
+}
+
+/* ---------- Baris tabel order yang bisa diklik (Dashboard) ---------- */
+body.app-page tr.order-row-link > td {
+  transition: background-color 0.15s ease;
+}
+
+body.app-page tr.order-row-link:hover > td,
+body.app-page tr.order-row-link:focus-within > td {
+  background-color: rgba(79, 120, 163, 0.08);
+}
+
+body.app-page tr.order-row-link .order-row-anchor {
+  color: inherit;
+}
+
+body.app-page tr.order-row-link:hover .order-row-anchor,
+body.app-page tr.order-row-link .order-row-anchor:focus-visible {
+  color: var(--app-primary);
+}
+
+/* ---------- Timeline status pesanan ---------- */
+body.app-page .order-timeline {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+body.app-page .order-timeline-step {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.28rem;
+  min-width: 0;
+  text-align: center;
+}
+
+body.app-page .order-timeline-step::before {
+  content: "";
+  position: absolute;
+  top: 11px;
+  left: calc(-50% + 14px);
+  right: calc(50% + 14px);
+  height: 3px;
+  border-radius: 999px;
+  background: var(--app-border);
+}
+
+body.app-page .order-timeline-step:first-child::before {
+  content: none;
+}
+
+body.app-page .order-timeline-step.is-done::before,
+body.app-page .order-timeline-step.is-active::before {
+  background: var(--app-primary);
+}
+
+body.app-page .order-timeline-dot {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border: 2px solid var(--app-border);
+  border-radius: 50%;
+  background: var(--app-surface);
+  color: var(--app-muted);
+  font-size: 0.65rem;
+  line-height: 1;
+}
+
+body.app-page .order-timeline-step.is-done .order-timeline-dot {
+  border-color: var(--app-primary);
+  background: var(--app-primary);
+  color: #fff;
+}
+
+body.app-page .order-timeline-step.is-active .order-timeline-dot {
+  border-color: var(--app-primary);
+  background: #fff;
+  color: var(--app-primary);
+  box-shadow: 0 0 0 4px var(--app-ring);
+}
+
+body.app-page .order-timeline-label {
+  color: var(--app-muted);
+  font-size: 0.72rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+body.app-page .order-timeline-step.is-done .order-timeline-label {
+  color: var(--app-text);
+}
+
+body.app-page .order-timeline-step.is-active .order-timeline-label {
+  color: var(--app-primary);
+  font-weight: 700;
+}
+
+body.app-page .order-progress {
+  padding: 0.7rem 0.85rem 0.65rem;
+  border: 1px solid var(--app-border-soft);
+  border-radius: 12px;
+  background: var(--app-surface-2);
+}
+
+/* ---------- Toolbar pencarian & filter pesanan ---------- */
+body.app-page .order-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+body.app-page .order-toolbar-search {
+  position: relative;
+  flex: 1 1 16rem;
+  min-width: 0;
+}
+
+body.app-page .order-toolbar-search .bi {
+  position: absolute;
+  top: 50%;
+  left: 0.75rem;
+  transform: translateY(-50%);
+  color: var(--app-muted);
+  font-size: 0.9rem;
+  pointer-events: none;
+}
+
+body.app-page .order-toolbar-search .form-control {
+  padding-left: 2.2rem;
+}
+
+body.app-page .order-toolbar .form-select {
+  flex: 0 0 auto;
+  width: auto;
+  min-width: 9.5rem;
+}
+
+@media (max-width: 575.98px) {
+  body.app-page .order-toolbar .form-select {
+    flex: 1 1 8.5rem;
+    min-width: 0;
+  }
+
+  body.app-page .order-toolbar .btn {
+    flex: 1 1 auto;
+  }
+}
+
+/* ---------- Form & rincian item pesanan ---------- */
+body.app-page .order-item-row {
+  padding: 0.75rem;
+  border: 1px solid var(--app-border-soft);
+  border-radius: 12px;
+  background: var(--app-surface-2);
+}
+
+body.app-page .order-item-row .form-text {
+  min-height: 1.1em;
+  margin-top: 0.25rem;
+}
+
+body.app-page .order-row-subtotal,
+body.app-page .order-add-subtotal {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  min-height: 38px;
+  padding: 0.375rem 0.75rem;
+  border: 1px solid var(--app-border-soft);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--app-primary);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+body.app-page .order-add-subtotal {
+  min-height: 31px;
+  padding: 0.2rem 0.55rem;
+  font-size: 0.85rem;
+}
+
+body.app-page .order-total-box {
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--app-border-soft);
+  border-radius: 12px;
+  background: var(--app-surface-2);
+}
+
+body.app-page .order-item-table-wrap {
+  overflow: hidden;
+  border: 1px solid var(--app-border-soft);
+  border-radius: 10px;
+}
+
+body.app-page .order-item-table {
+  margin-bottom: 0;
+  font-size: 0.86rem;
+}
+
+body.app-page .order-item-table > :not(caption) > * > * {
+  padding: 0.5rem 0.75rem;
+  border-bottom-color: var(--app-border-soft);
+  background: transparent;
+}
+
+body.app-page .order-item-table > thead > tr > th {
+  background: var(--app-surface-2);
+  color: var(--app-muted);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+body.app-page .order-item-table > tbody > tr:last-child > td {
+  border-bottom: 0;
+}
+
+/* ---------- Kartu pesanan aktif di Dashboard ---------- */
+body.app-page .active-order-card {
+  border-left: 4px solid var(--app-primary);
+}
+
+body.app-page .active-order-progress {
+  height: 8px;
+  border-radius: 999px;
+  background: #e6edf5;
+}
+
+body.app-page .active-order-progress .progress-bar {
+  border-radius: 999px;
+  background: var(--app-primary);
+}
+
+/* ---------- Cetak: matikan animasi masuk ---------- */
+@media print {
+  body.app-page .app-main {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  body.app-page .app-sidebar .sidebar-wrapper .sidebar-menu .nav-link {
+    transform: none !important;
+    box-shadow: none !important;
+  }
+}
+
+/* ---------- Hormati preferensi pengguna ---------- */
+@media (prefers-reduced-motion: reduce) {
+  /* Drum brand tetap berputar (animasi inti, bukan transisi dekoratif) */
+  body.app-page .app-brand-mark .app-drum {
+    animation: app-drum-spin 5s linear infinite !important;
+  }
+
+  body.app-page .app-main {
+    animation: none !important;
+  }
+
+  body.app-page .app-sidebar .sidebar-wrapper .sidebar-menu .nav-link,
+  body.app-page .app-sidebar .sidebar-wrapper .sidebar-menu .nav-link .nav-icon {
+    transition: none !important;
+  }
+
+  body.app-page .app-sidebar .sidebar-wrapper .sidebar-menu .nav-link:active,
+  body.app-page .app-sidebar .sidebar-wrapper .sidebar-menu .nav-link:hover,
+  body.app-page .app-sidebar .sidebar-wrapper .sidebar-menu .nav-link:focus-visible,
+  body.app-page .app-sidebar .sidebar-wrapper .sidebar-menu .nav-link:hover .nav-icon,
+  body.app-page .app-sidebar .sidebar-wrapper .sidebar-menu .nav-link:focus-visible .nav-icon {
+    transform: none !important;
+  }
+
+  body.app-page .rating-picker label {
+    transition: none !important;
+    transform: none !important;
+  }
+
+  body.app-page .outlet-card {
+    transition: none !important;
+    transform: none !important;
+  }
+
+  body.app-page .profile-avatar-trigger .profile-user-img,
+  body.app-page .profile-avatar-badge,
+  body.app-page .avatar-option-figure,
+  body.app-page .avatar-option-check,
+  body.app-page .avatar-status,
+  body.app-page tr.order-row-link > td {
+    transition: none !important;
+    transform: none !important;
+  }
+}
